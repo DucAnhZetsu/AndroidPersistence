@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Contact Database</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="contact_avatar">Contact Avatar</string>
+    <string name="select_avatar">Select Avatar</string>
+    <string name="avatar_1">Avatar 1</string>
+    <string name="avatar_2">Avatar 2</string>
+    <string name="avatar_3">Avatar 3</string>
+    <string name="avatar_4">Avatar 4</string>
+    <string name="avatar_5">Avatar 5</string>
+    <string name="selected_avatar">Selected Avatar</string>
+    <string name="contact_name">Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email_address">Email Address</string>
+    <string name="date_of_birth">Date of Birth (DD/MM/YYYY)</string>
+    <string name="save">Save</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="no_contacts">No contacts yet. Tap + to add one.</string>
+</resources>
